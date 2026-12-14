@@ -1,6 +1,10 @@
 # street-sensor-selection
 
-Code for the numerical simulations contained in the monograph "Optimal Sensor Selection for Traffic Flow Monitoring and Estimation: A System Observability Perspective", by Marco Fabris and Angelo Cenedese.
+Code for the numerical simulations contained in the monograph 
+
+Fabris M, Cenedese A (2026), "Optimal sensor selection for traffic flow monitoring and estimation". Foundations and Trends in Systems and Control, Vol. 13 No. 2-3 pp. 73–287, doi: https://doi.org/10.1108/FTSYS-03-2026-0039.
+
+The preprint is also available in this repository (look for monograph.pdf)
 
 ______________________________________________________________________________________________________________________________________________________________________
 How to run the code:
